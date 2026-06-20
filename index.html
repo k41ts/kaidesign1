@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anime Manga Landing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@500;700;900&family=Paytone+One&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles-v2.css" />
+  </head>
+  <body class="preload">
+    <main class="page-shell">
+      <img class="page-shell__bg" src="thumb-1920-1407980.jpg" onerror="this.onerror=null;this.src='thumb.jpg'" alt="Background art" />
+      <div class="page-shell__overlay"></div>
+
+      <!-- Intro overlay: shows initial background + Open button -->
+      <div class="intro-overlay" id="introOverlay" role="dialog" aria-label="Intro overlay">
+        <div class="intro-overlay__inner">
+          <h2 class="intro-title">これは私の愛しい人への贈り物です</h2>
+          <button id="introOpen" class="intro-open" type="button" aria-label="Open site">Open</button>
+        </div>
+      </div>
+
+      <section class="hero-card">
+        <div class="hero-card__glow hero-card__glow--left"></div>
+        <div class="hero-card__glow hero-card__glow--right"></div>
+
+        <header class="topbar">
+          <div class="brand">私の妻、エヴァネスシア</div>
+
+          <div class="topbar__actions">
+            <label class="search">
+              <span class="search__icon" aria-hidden="true">⌕</span>
+              <input type="text" placeholder="Search" />
+            </label>
+
+            <button class="icon-btn" type="button" aria-label="Notifications">◌</button>
+
+            <button class="profile" type="button">
+              <span>Hi, Kai</span>
+              <span class="profile__avatar" aria-hidden="true">I</span>
+            </button>
+          </div>
+        </header>
+
+        <aside class="side-nav" aria-label="Primary navigation">
+          <a class="side-nav__item is-active" href="#" aria-label="Home">⌂</a>
+          <a class="side-nav__item" href="#" aria-label="Search">⌕</a>
+          <a class="side-nav__item" href="#" aria-label="Explore">⌘</a>
+          <a class="side-nav__item" href="#" aria-label="Settings">◎</a>
+        </aside>
+
+        <div class="hero-copy">
+          <p class="eyebrow">Introducing</p>
+          <h1 aria-label="Evanescia"><span id="titleText" class="title-text">Evanescia</span><span class="typing-caret" aria-hidden="true"></span></h1>
+          <div class="title-jp" aria-hidden="true">エヴァネスシア</div>
+        </div>
+
+        <div class="hero-art">
+          <img src="Evanescia_Render3_Hoyo-transparents.png" alt="Hero character art" />
+        </div>
+
+        <div class="decor decor--bars"></div>
+        <div class="decor decor--circle decor--left"></div>
+        <div class="decor decor--circle decor--right"></div>
+
+        <!-- Kanji decorative accents -->
+        <div class="kanji-decor" aria-hidden="true">
+          <span class="deco-kanji deco-1">夢</span>
+          <span class="deco-kanji deco-2">花</span>
+          <span class="deco-kanji deco-3">心</span>
+          <span class="deco-kanji deco-4">時</span>
+        </div>
+
+        <!-- Idle marquee Japanese text -->
+        <div class="idle-marquee" aria-hidden="true">
+          <div class="idle-marquee__inner">最新・新作　　/　　おすすめ　　/　　読む　　/　　無料　　/　　人気</div>
+        </div>
+
+        <!-- Vertical Japanese strip -->
+        <div class="vertical-strip" aria-hidden="true">
+          <span>新作・人気・おすすめ</span>
+        </div>
+
+        <!-- Brush stroke SVG (decorative) -->
+        <svg class="brush-stroke" viewBox="0 0 600 200" aria-hidden="true" preserveAspectRatio="xMidYMid meet">
+          <path d="M10 90 C120 10, 240 10, 360 70 C430 110, 520 120, 590 100" fill="none" stroke="#f4bf3d" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+        </svg>
+
+        <!-- Hanko (red stamp) -->
+        <svg class="hanko" viewBox="0 0 120 120" aria-hidden="true" preserveAspectRatio="xMidYMid meet">
+          <circle cx="60" cy="60" r="56" fill="#d33a2b" opacity="0.95" />
+          <text x="50%" y="54%" text-anchor="middle" font-family="Noto Sans JP, serif" font-size="44" fill="#fff" font-weight="700">印</text>
+        </svg>
+
+        <!-- Ink spill texture (subtle) -->
+        <svg class="ink-spill" viewBox="0 0 400 200" aria-hidden="true" preserveAspectRatio="xMidYMid meet">
+          <path d="M20 110 C40 30, 120 10, 180 34 C220 50, 260 88, 320 86 C360 84, 380 110, 360 132 C320 170, 240 160, 200 150 C160 140, 80 150, 20 110 Z" fill="#d33a2b" opacity="0.14"/>
+        </svg>
+
+        <section class="promo promo--left">
+          <div class="promo__copy">
+            <p>Look at my project</p>
+            <h2>go</h2>
+          </div>
+          <a class="cta" href="#">
+            <span>My Portofolio</span>
+            <span class="cta__icon">↗</span>
+          </a>
+        </section>
+
+        <section class="promo promo--right">
+          <div class="promo__copy promo__copy--right">
+            <p>I am Available for </p>
+            <h2>freelance</h2>
+          </div>
+          <a class="cta" href="#">
+            <span>Contact me</span>
+            <span class="cta__icon">↗</span>
+          </a>
+        </section>
+      </section>
+    </main>
+    <script>
+      (function(){
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          document.body.classList.remove('preload');
+          document.body.classList.add('loaded');
+          return;
+        }
+        // If an intro overlay exists, wait to add `loaded` until the user clicks "Open".
+        var intro = document.getElementById('introOverlay');
+        if (intro) {
+          // keep `preload` for now; `loaded` will be added by the overlay close handler
+          return;
+        }
+        window.addEventListener('DOMContentLoaded', function(){
+          requestAnimationFrame(function(){
+            document.body.classList.remove('preload');
+            document.body.classList.add('loaded');
+          });
+        });
+      })();
+    </script>
+    <script>
+      (function(){
+        var overlay = document.getElementById('introOverlay');
+        var btn = document.getElementById('introOpen');
+        function closeIntro(){
+          if (!overlay) return;
+          document.body.classList.add('intro-closed');
+          overlay.setAttribute('aria-hidden','true');
+          // after transition remove from DOM to avoid capturing pointer events
+          setTimeout(function(){ if (overlay && overlay.parentNode) overlay.parentNode.removeChild(overlay); }, 600);
+          // ensure animations proceed
+          document.body.classList.add('loaded');
+          // focus first interactive element
+          var target = document.querySelector('.cta, .search input, .side-nav__item');
+          if (target) target.focus && target.focus();
+        }
+
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          // skip overlay for reduced motion users
+          closeIntro();
+          return;
+        }
+
+        if (btn) btn.addEventListener('click', function(){ closeIntro(); });
+        // allow clicking overlay background to open as well
+        if (overlay) overlay.addEventListener('click', function(e){ if (e.target === overlay) closeIntro(); });
+      })();
+    </script>
+    <script>
+      (function(){
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const el = document.getElementById('titleText');
+        if (!el) return;
+
+        const texts = ['Evanescia', 'エヴァネスシア'];
+        let textIdx = 0;
+        let charIdx = 0;
+        let typing = true; // true = typing, false = deleting
+
+        const typeSpeed = 90; // ms per char
+        const deleteSpeed = 60;
+        const pauseAfterType = 1200;
+        const pauseAfterDelete = 500;
+
+        function step(){
+          const current = texts[textIdx];
+          if (typing) {
+            charIdx++;
+            el.textContent = current.slice(0, charIdx);
+            if (charIdx >= current.length) {
+              typing = false;
+              setTimeout(step, pauseAfterType);
+              return;
+            }
+            setTimeout(step, typeSpeed);
+          } else {
+            charIdx--;
+            el.textContent = current.slice(0, charIdx);
+            if (charIdx <= 0) {
+              typing = true;
+              textIdx = (textIdx + 1) % texts.length;
+              setTimeout(step, pauseAfterDelete);
+              return;
+            }
+            setTimeout(step, deleteSpeed);
+          }
+        }
+
+        // start after a slight delay so hero entrance can finish
+        setTimeout(step, 420);
+      })();
+    </script>
+  </body>
+</html>
